@@ -1,0 +1,4 @@
+python-telegram-bot==21.11.1
+python-dotenv==1.2.4
+httpx==0.29.0
+edge-tts==7.4.2
